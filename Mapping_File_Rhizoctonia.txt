@@ -1,0 +1,69 @@
+Sample	Treatment	Concentration	Tomatine	Pathogen	BxC	BxT	BxP	BxCxTxP	Name
+B.HGF1NT1	GF	1g	NT	Healthy	GF_1g	GF_NT	GF_Healthy	GF_1g_NT_Healthy	B.HGF1NT1
+B.HGF1NT2	GF	1g	NT	Healthy	GF_1g	GF_NT	GF_Healthy	GF_1g_NT_Healthy	B.HGF1NT2
+B.HGF1NT3	GF	1g	NT	Healthy	GF_1g	GF_NT	GF_Healthy	GF_1g_NT_Healthy	B.HGF1NT3
+B.HGF1NT4	GF	1g	NT	Healthy	GF_1g	GF_NT	GF_Healthy	GF_1g_NT_Healthy	B.HGF1NT4
+B.HGF1NT5	GF	1g	NT	Healthy	GF_1g	GF_NT	GF_Healthy	GF_1g_NT_Healthy	B.HGF1NT5
+B.HGF1NT6	GF	1g	NT	Healthy	GF_1g	GF_NT	GF_Healthy	GF_1g_NT_Healthy	B.HGF1NT6
+B.HNT0NT7	NT	0g	NT	Healthy	NT_0g	NT_NT	NT_Healthy	NT_0g_NT_Healthy	B.HNT0NT7
+B.HNT0NT8	NT	0g	NT	Healthy	NT_0g	NT_NT	NT_Healthy	NT_0g_NT_Healthy	B.HNT0NT8
+B.HNT0NT9	NT	0g	NT	Healthy	NT_0g	NT_NT	NT_Healthy	NT_0g_NT_Healthy	B.HNT0NT9
+B.HNT0NTA	NT	0g	NT	Healthy	NT_0g	NT_NT	NT_Healthy	NT_0g_NT_Healthy	B.HNT0NTA
+B.HNT0NTB	NT	0g	NT	Healthy	NT_0g	NT_NT	NT_Healthy	NT_0g_NT_Healthy	B.HNT0NTB
+B.HNT0NTC	NT	0g	NT	Healthy	NT_0g	NT_NT	NT_Healthy	NT_0g_NT_Healthy	B.HNT0NTC
+B.HPI1NT1	Poplar	1g	NT	Healthy	Poplar_1g	Poplar_NT	Poplar_Healthy	Poplar_1g_NT_Healthy	B.HPI1NT1
+B.HPI1NT2	Poplar	1g	NT	Healthy	Poplar_1g	Poplar_NT	Poplar_Healthy	Poplar_1g_NT_Healthy	B.HPI1NT2
+B.HPI1NT3	Poplar	1g	NT	Healthy	Poplar_1g	Poplar_NT	Poplar_Healthy	Poplar_1g_NT_Healthy	B.HPI1NT3
+B.HPI1NT4	Poplar	1g	NT	Healthy	Poplar_1g	Poplar_NT	Poplar_Healthy	Poplar_1g_NT_Healthy	B.HPI1NT4
+B.HPI1NT5	Poplar	1g	NT	Healthy	Poplar_1g	Poplar_NT	Poplar_Healthy	Poplar_1g_NT_Healthy	B.HPI1NT5
+B.HPI1NT6	Poplar	1g	NT	Healthy	Poplar_1g	Poplar_NT	Poplar_Healthy	Poplar_1g_NT_Healthy	B.HPI1NT6
+B.HSL1NT1	StemLeaves	1g	NT	Healthy	StemLeaves_1g	StemLeaves_NT	StemLeaves_Healthy	StemLeaves_1g_NT_Healthy	B.HSL1NT1
+B.HSL1NT2	StemLeaves	1g	NT	Healthy	StemLeaves_1g	StemLeaves_NT	StemLeaves_Healthy	StemLeaves_1g_NT_Healthy	B.HSL1NT2
+B.HSL1NT3	StemLeaves	1g	NT	Healthy	StemLeaves_1g	StemLeaves_NT	StemLeaves_Healthy	StemLeaves_1g_NT_Healthy	B.HSL1NT3
+B.HSL1NT4	StemLeaves	1g	NT	Healthy	StemLeaves_1g	StemLeaves_NT	StemLeaves_Healthy	StemLeaves_1g_NT_Healthy	B.HSL1NT4
+B.HSL1NT5	StemLeaves	1g	NT	Healthy	StemLeaves_1g	StemLeaves_NT	StemLeaves_Healthy	StemLeaves_1g_NT_Healthy	B.HSL1NT5
+B.HSL1NT6	StemLeaves	1g	NT	Healthy	StemLeaves_1g	StemLeaves_NT	StemLeaves_Healthy	StemLeaves_1g_NT_Healthy	B.HSL1NT6
+B.RGF1NT1	GF	1g	NT	R. solani	GF_1g	GF_NT	GF_R. solani	GF_1g_NT_R. solani	B.RGF1NT1
+B.RGF1NT2	GF	1g	NT	R. solani	GF_1g	GF_NT	GF_R. solani	GF_1g_NT_R. solani	B.RGF1NT2
+B.RGF1NT3	GF	1g	NT	R. solani	GF_1g	GF_NT	GF_R. solani	GF_1g_NT_R. solani	B.RGF1NT3
+B.RGF1NT4	GF	1g	NT	R. solani	GF_1g	GF_NT	GF_R. solani	GF_1g_NT_R. solani	B.RGF1NT4
+B.RGF1NT5	GF	1g	NT	R. solani	GF_1g	GF_NT	GF_R. solani	GF_1g_NT_R. solani	B.RGF1NT5
+B.RGF1NT6	GF	1g	NT	R. solani	GF_1g	GF_NT	GF_R. solani	GF_1g_NT_R. solani	B.RGF1NT6
+B.RGF1TOM1	GF	1g	TOM	R. solani	GF_1g	GF_TOM	GF_R. solani	GF_1g_TOM_R. solani	B.RGF1TOM1
+B.RGF1TOM2	GF	1g	TOM	R. solani	GF_1g	GF_TOM	GF_R. solani	GF_1g_TOM_R. solani	B.RGF1TOM2
+B.RGF1TOM3	GF	1g	TOM	R. solani	GF_1g	GF_TOM	GF_R. solani	GF_1g_TOM_R. solani	B.RGF1TOM3
+B.RGF1TOM4	GF	1g	TOM	R. solani	GF_1g	GF_TOM	GF_R. solani	GF_1g_TOM_R. solani	B.RGF1TOM4
+B.RGF1TOM5	GF	1g	TOM	R. solani	GF_1g	GF_TOM	GF_R. solani	GF_1g_TOM_R. solani	B.RGF1TOM5
+B.RGF1TOM6	GF	1g	TOM	R. solani	GF_1g	GF_TOM	GF_R. solani	GF_1g_TOM_R. solani	B.RGF1TOM6
+B.RNT0NT1	NT	0g	NT	R. solani	NT_0g	NT_NT	NT_R. solani	NT_0g_NT_R. solani	B.RNT0NT1
+B.RNT0NT2	NT	0g	NT	R. solani	NT_0g	NT_NT	NT_R. solani	NT_0g_NT_R. solani	B.RNT0NT2
+B.RNT0NT3	NT	0g	NT	R. solani	NT_0g	NT_NT	NT_R. solani	NT_0g_NT_R. solani	B.RNT0NT3
+B.RNT0NT4	NT	0g	NT	R. solani	NT_0g	NT_NT	NT_R. solani	NT_0g_NT_R. solani	B.RNT0NT4
+B.RNT0NT5	NT	0g	NT	R. solani	NT_0g	NT_NT	NT_R. solani	NT_0g_NT_R. solani	B.RNT0NT5
+B.RNT0NT6	NT	0g	NT	R. solani	NT_0g	NT_NT	NT_R. solani	NT_0g_NT_R. solani	B.RNT0NT6
+B.RPO1NT1	Poplar	1g	NT	R. solani	Poplar_1g	Poplar_NT	Poplar_R. solani	Poplar_1g_NT_R. solani	B.RPO1NT1
+B.RPO1NT2	Poplar	1g	NT	R. solani	Poplar_1g	Poplar_NT	Poplar_R. solani	Poplar_1g_NT_R. solani	B.RPO1NT2
+B.RPO1NT3	Poplar	1g	NT	R. solani	Poplar_1g	Poplar_NT	Poplar_R. solani	Poplar_1g_NT_R. solani	B.RPO1NT3
+B.RPO1NT4	Poplar	1g	NT	R. solani	Poplar_1g	Poplar_NT	Poplar_R. solani	Poplar_1g_NT_R. solani	B.RPO1NT4
+B.RPO1NT5	Poplar	1g	NT	R. solani	Poplar_1g	Poplar_NT	Poplar_R. solani	Poplar_1g_NT_R. solani	B.RPO1NT5
+B.RPO1NT6	Poplar	1g	NT	R. solani	Poplar_1g	Poplar_NT	Poplar_R. solani	Poplar_1g_NT_R. solani	B.RPO1NT6
+B.RPO1TOM1	Poplar	1g	TOM	R. solani	Poplar_1g	Poplar_TOM	Poplar_R. solani	Poplar_1g_TOM_R. solani	B.RPO1TOM1
+B.RPO1TOM2	Poplar	1g	TOM	R. solani	Poplar_1g	Poplar_TOM	Poplar_R. solani	Poplar_1g_TOM_R. solani	B.RPO1TOM2
+B.RPO1TOM3	Poplar	1g	TOM	R. solani	Poplar_1g	Poplar_TOM	Poplar_R. solani	Poplar_1g_TOM_R. solani	B.RPO1TOM3
+B.RPO1TOM4	Poplar	1g	TOM	R. solani	Poplar_1g	Poplar_TOM	Poplar_R. solani	Poplar_1g_TOM_R. solani	B.RPO1TOM4
+B.RPO1TOM5	Poplar	1g	TOM	R. solani	Poplar_1g	Poplar_TOM	Poplar_R. solani	Poplar_1g_TOM_R. solani	B.RPO1TOM5
+B.RPO1TOM6	Poplar	1g	TOM	R. solani	Poplar_1g	Poplar_TOM	Poplar_R. solani	Poplar_1g_TOM_R. solani	B.RPO1TOM6
+B.RSL1NT3	StemLeaves	1g	NT	R. solani	StemLeaves_1g	StemLeaves_NT	StemLeaves_R. solani	StemLeaves_1g_NT_R. solani	B.RSL1NT3
+B.RSL1NT4	StemLeaves	1g	NT	R. solani	StemLeaves_1g	StemLeaves_NT	StemLeaves_R. solani	StemLeaves_1g_NT_R. solani	B.RSL1NT4
+B.RSL1NT5	StemLeaves	1g	NT	R. solani	StemLeaves_1g	StemLeaves_NT	StemLeaves_R. solani	StemLeaves_1g_NT_R. solani	B.RSL1NT5
+B.RSL1NT6	StemLeaves	1g	NT	R. solani	StemLeaves_1g	StemLeaves_NT	StemLeaves_R. solani	StemLeaves_1g_NT_R. solani	B.RSL1NT6
+B.RSL1TOM1	StemLeaves	1g	TOM	R. solani	StemLeaves_1g	StemLeaves_TOM	StemLeaves_R. solani	StemLeaves_1g_TOM_R. solani	B.RSL1TOM1
+B.RSL1TOM2	StemLeaves	1g	TOM	R. solani	StemLeaves_1g	StemLeaves_TOM	StemLeaves_R. solani	StemLeaves_1g_TOM_R. solani	B.RSL1TOM2
+B.RSL1TOM5	StemLeaves	1g	TOM	R. solani	StemLeaves_1g	StemLeaves_TOM	StemLeaves_R. solani	StemLeaves_1g_TOM_R. solani	B.RSL1TOM5
+B.RSL1TOM6	StemLeaves	1g	TOM	R. solani	StemLeaves_1g	StemLeaves_TOM	StemLeaves_R. solani	StemLeaves_1g_TOM_R. solani	B.RSL1TOM6
+B.RTR0NT1	Trichoderma	0g	NT	R. solani	Trichoderma_0g	Trichoderma_NT	Trichoderma_R. solani	Trichoderma_0g_NT_R. solani	B.RTR0NT1
+B.RTR0NT2	Trichoderma	0g	NT	R. solani	Trichoderma_0g	Trichoderma_NT	Trichoderma_R. solani	Trichoderma_0g_NT_R. solani	B.RTR0NT2
+B.RTR0NT3	Trichoderma	0g	NT	R. solani	Trichoderma_0g	Trichoderma_NT	Trichoderma_R. solani	Trichoderma_0g_NT_R. solani	B.RTR0NT3
+B.RTR0NT4	Trichoderma	0g	NT	R. solani	Trichoderma_0g	Trichoderma_NT	Trichoderma_R. solani	Trichoderma_0g_NT_R. solani	B.RTR0NT4
+B.RTR0NT5	Trichoderma	0g	NT	R. solani	Trichoderma_0g	Trichoderma_NT	Trichoderma_R. solani	Trichoderma_0g_NT_R. solani	B.RTR0NT5
+B.RTR0NT6	Trichoderma	0g	NT	R. solani	Trichoderma_0g	Trichoderma_NT	Trichoderma_R. solani	Trichoderma_0g_NT_R. solani	B.RTR0NT6

@@ -1,0 +1,13 @@
+Sample	Treatment	Concentration	Tomatine	Pathogen	BxC	BxT	BxP	BxCxTxP	Name
+GF_1g_NT_Healthy	GF	1.0g	NT	Healthy	GF_1.0g	GF_NT	GF_Healthy	GF_1.0g_NT_Healthy	GF_1g_NT_Healthy
+GF_1g_NT_R. solani	GF	1.0g	NT	R. solani	GF_1.0g	GF_NT	GF_R. solani	GF_1.0g_NT_R. solani	GF_1g_NT_R. solani
+GF_1g_TOM_R. solani	GF	1.0g	TOM	R. solani	GF_1.0g	GF_TOM	GF_Healthy	GF_1.0g_TOM_Healthy	GF_1g_TOM_R. solani
+NT_0g_NT_Healthy	NT	0g	NT	Healthy	NT_0g	NT_NT	NT_Healthy	NT_0g_NT_Healthy	NT_0g_NT_Healthy
+NT_0g_NT_R. solani	NT	0g	NT	R. solani	NT_0g	NT_NT	NT_R. solani	NT_0g_NT_R. solani	NT_0g_NT_R. solani
+Poplar_1g_NT_Healthy	Poplar	1.0g	NT	Healthy	Poplar_1.0g	Poplar_NT	Poplar_Healthy	Poplar_1.0g_NT_Healthy	Poplar_1g_NT_Healthy
+Poplar_1g_NT_R. solani	Poplar	1.0g	NT	R. solani	Poplar_1.0g	Poplar_NT	Poplar_R. solani	Poplar_1.0g_NT_R. solani	Poplar_1g_NT_R. solani
+Poplar_1g_TOM_R. solani	Poplar	1.0g	TOM	R. solani	Poplar_1.0g	Poplar_TOM	Poplar_R. solani	Poplar_1.0g_TOM_R. solani	Poplar_1g_TOM_R. solani
+StemLeaves_1g_NT_Healthy	SL	1.0g	NT	Healthy	SL_1.0g	SL_NT	SL_Healthy	SL_1.0g_NT_Healthy	StemLeaves_1g_NT_Healthy
+StemLeaves_1g_NT_R. solani	SL	1.0g	NT	R. solani	SL_1.0g	SL_NT	SL_R. solani	SL_1.0g_NT_R. solani	StemLeaves_1g_NT_R. solani
+StemLeaves_1g_TOM_R. solani	SL	1.0g	TOM	R. solani	SL_1.0g	SL_TOM	SL_R. solani	SL_1.0g_TOM_R. solani	StemLeaves_1g_TOM_R. solani
+Trichoderma_0g_NT_R. solani	Trichoderma	0g	NT	R. solani	Trichoderma_0g	Trichoderma_NT	Trichoderma_R. solani	Trichoderma_0g_NT_R. solani	Trichoderma_0g_NT_R. solani

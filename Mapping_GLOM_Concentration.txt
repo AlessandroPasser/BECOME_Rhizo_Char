@@ -1,0 +1,13 @@
+Sample	Treatment	Concentration	Tomatine	Pathogen	BxC	BxT	BxP	BxCxTxP	Name
+GF_0.5g_NT_Healthy	GF	0.5g	NT	Healthy	GF_0.5g	GF_NT	GF_Healthy	GF_0.5g_NT_Healthy	GF_0.5g_NT_Healthy
+GF_1.5g_NT_Healthy	GF	1.5g	NT	Healthy	GF_1.5g	GF_NT	GF_Healthy	GF_1.5g_NT_Healthy	GF_1.5g_NT_Healthy
+GF_1g_NT_Healthy	GF	1.0g	NT	Healthy	GF_1.0g	GF_NT	GF_Healthy	GF_1.0g_NT_Healthy	GF_1g_NT_Healthy
+NT_0g_NT_Healthy	NT	0g	NT	Healthy	NT_0g	NT_NT	NT_Healthy	NT_0g_NT_Healthy	NT_0g_NT_Healthy
+Olive_0.5g_NT_Healthy	Olive	0.5g	NT	Healthy	Olive_0.5g	Olive_NT	Olive_Healthy	Olive_0.5g_NT_Healthy	Olive_0.5g_NT_Healthy
+Olive_1.5g_NT_Healthy	Olive	1.5g	NT	Healthy	Olive_1.5g	Olive_NT	Olive_Healthy	Olive_1.5g_NT_Healthy	Olive_1.5g_NT_Healthy
+Olive_1g_NT_Healthy	Olive	1.0g	NT	Healthy	Olive_1.0g	Olive_NT	Olive_Healthy	Olive_1.0g_NT_Healthy	Olive_1g_NT_Healthy
+Poplar_0.5g_NT_Healthy	Poplar	0.5g	NT	Healthy	Poplar_0.5g	Poplar_NT	Poplar_Healthy	Poplar_0.5g_NT_Healthy	Poplar_0.5g_NT_Healthy
+Poplar_1.5g_NT_Healthy	Poplar	1.5g	NT	Healthy	Poplar_1.5g	Poplar_NT	Poplar_Healthy	Poplar_1.5g_NT_Healthy	Poplar_1.5g_NT_Healthy
+Poplar_1g_NT_Healthy	Poplar	1.0g	NT	Healthy	Poplar_1.0g	Poplar_NT	Poplar_Healthy	Poplar_1.0g_NT_Healthy	Poplar_1g_NT_Healthy
+StemLeaves_0.5g_NT_Healthy	SL	0.5g	NT	Healthy	SL_0.5g	SL_NT	SL_Healthy	SL_0.5g_NT_Healthy	StemLeaves_0.5g_NT_Healthy
+StemLeaves_1g_NT_Healthy	SL	1.0g	NT	Healthy	SL_1.0g	SL_NT	SL_Healthy	SL_1.0g_NT_Healthy	StemLeaves_1g_NT_Healthy
